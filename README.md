@@ -1,2 +1,2 @@
-# the_prooject
+# the_project
 first repository 
